@@ -1,208 +1,55 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00C6FF&height=200&section=header&text=Nithish%20Reddy%20Mendu&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Intern%20Candidate%20%7C%20Full-Stack%20%26%20AI%20Developer&descAlignY=55&descSize=17" width="100%"/>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Nithish-2809&color=0072FF&style=for-the-badge&label=Profile+Views" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=1000&color=0072FF&center=true&vCenter=true&width=700&lines=B.Tech+CSE+%40+MGIT+Hyderabad+%C2%B7+CGPA+9.3%2F10;ElectricSearch+%C2%B7+TeamFlow+%C2%B7+LocalLynk;600%2B+DSA+Problems+Solved+%C2%B7+Hackathon+Runner-Up;Open+to+Software+Engineering+Internships" alt="Typing SVG" />
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-electrowiz.site-0072FF?style=flat-square&logo=vercel&logoColor=white)](https://electrowiz.site)
-[![GitHub](https://img.shields.io/badge/GitHub-Nithish--2809-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nithish-2809)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-nithishreddy2809%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nithishreddy2809@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-250%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/)
-[![GeeksforGeeks](https://img.shields.io/badge/GFG-190%2B_Solved-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/)
-
-</div>
-
-<br/>
-
-## About
-
-I'm a second-year Computer Science undergraduate at **Mahatma Gandhi Institute of Technology (MGIT), Hyderabad**, maintaining a **9.3/10 CGPA**. I build full-stack and AI-integrated products end to end — from offline desktop applications with custom OCR pipelines to real-time collaboration platforms handling live socket events at scale.
-
-- 🎓 B.Tech CSE, MGIT Hyderabad (2024 – 2028) — CGPA 9.3/10
-- 🏗️ Shipped three production-grade projects: an offline AI search engine, a real-time project management platform, and a geospatial marketplace
-- 🥈 Runner-up, 24-Hour Hackathon at KL University (120+ teams) · Top 7, JNTU Brainstorm
-- 🧮 440+ DSA problems solved across LeetCode and GeeksforGeeks
-- 📜 Certified — Postman API Fundamentals · Data Science with NumPy & Pandas (CampusX)
-- 🎯 Currently seeking **Software Engineering internships**
-
-<br/>
-
-## Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-433E38?style=for-the-badge)
-
-**Backend & Real-Time**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-DC382D?style=for-the-badge)
-
-**Desktop & AI**
-
-![Electron](https://img.shields.io/badge/Electron.js-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-4285F4?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Transformer_Embeddings-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-**Databases**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite_FTS5-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-
-</div>
-
-<br/>
-
-## Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### ElectricSearch
-**Offline-first desktop search engine** built on Electron.js — indexes 1,000+ images via OCR and returns full-text and semantic search results without any cloud dependency.
-
-- Multi-threaded OCR pipeline using Node.js Worker Threads — **+56% throughput**
-- Offline semantic search with `Xenova/bge-small-en-v1.5` (384-dim embeddings, cosine similarity), 40–60ms retrieval
-- SQLite FTS5 indexing delivering **8–12ms** full-text search
-- Secure architecture: 25+ IPC APIs, preload scripts, context isolation
-
-`Electron.js` `React.js` `Node.js` `SQLite FTS5` `Tesseract OCR` `Transformers`
-
-**[Repository →](https://github.com/Nithish-2809)** &nbsp;·&nbsp; **[Live Demo →](https://github.com/Nithish-2809)**
-
-</td>
-<td width="50%" valign="top">
-
-### TeamFlow
-**Trello-inspired real-time collaboration platform** exposing 40+ REST APIs across authentication, boards, tasks, invitations, and team messaging.
-
-- Real-time board sync via Socket.IO — 10+ synchronized live events
-- Transaction-safe MongoDB backend with RBAC and cascade deletion
-- Modular React frontend using custom hooks, Zustand, and drag-and-drop
-- Async email delivery via BullMQ + Redis background workers
-
-`React.js` `Node.js` `MongoDB` `Socket.IO` `JWT` `Redis` `BullMQ`
-
-**[Repository →](https://github.com/Nithish-2809)** &nbsp;·&nbsp; **[Live Demo →](https://github.com/Nithish-2809)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### LocalLynk
-**Hyperlocal MERN marketplace** enabling location-based buying and selling with geospatial search and secure payments.
-
-- MongoDB 2dsphere indexes for radius-based location discovery
-- JWT + Google OAuth authentication with protected routes
-- Stripe-integrated secure payments
-- 15+ REST APIs covering the full order lifecycle
-
-`React.js` `Node.js` `Express.js` `MongoDB` `Stripe API` `JWT`
-
-**[Repository →](https://github.com/Nithish-2809)** &nbsp;·&nbsp; **[Live Demo →](https://github.com/Nithish-2809)**
-
-</td>
-<td width="50%" valign="top">
-
-### Achievements & Certifications
-
-- 🥈 Runner-up — 24-Hour Hackathon, KL University (120+ teams)
-- 🏅 Top 7 — JNTU Brainstorm Hackathon
-- 🧮 440+ DSA problems solved (LeetCode + GFG)
-- 📜 Postman API Fundamentals — Certified
-- 📜 Data Science Master Program (NumPy & Pandas) — CampusX
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nithish-2809&show_icons=true&theme=github-green&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish-2809&layout=compact&theme=github-green&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nithish-2809&hide_border=true&background=0D1117&stroke=2EA043&ring=2EA043&fire=39D353&currStreakLabel=2EA043&sideLabels=39D353&currStreakNum=39D353&sideNums=39D353&dates=2EA043" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Nithish-2809&theme=algolia&no-frame=true&column=7&margin-w=8&margin-h=8" width="100%"/>
-
-</div>
-
-<br/>
-
-## Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nithish-2809&bg_color=0D1117&color=39D353&line=2EA043&point=39D353&area_color=2EA043&area=true&hide_border=true" width="100%"/>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Nithish-2809/Nithish-2809/main/assets/contribution-calendar.svg" width="100%" alt="Nithish-2809's contribution calendar"/>
-
-</div>
-
-<br/>
-
-## Connect
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nithishreddy2809@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://electrowiz.site)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/)
-
-
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=100&section=footer" width="100%"/>
-
-</div>
+  <img width="100%" alt="Nithish Reddy Mendu • AI Engineering and Software Development" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0B1220,60:12365B,100:0F766E&amp;height=172&amp;text=Nithish%20Reddy%20Mendu&amp;fontSize=48&amp;fontColor=F0FDFA&amp;fontAlignY=42&amp;desc=AI%20ENGINEERING%20%20%2F%20%20SOFTWARE%20DEVELOPMENT&amp;descAlignY=69&amp;descSize=18&amp;descColor=99F6E4" />
+  <p><strong>B.Tech in Computer Science · MGIT Hyderabad · Class of 2028</strong><br/>
+  Open to AI engineering and software development internships</p>
+  <p>
+    <a href="https://electrowiz.site"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
+    <a href="https://www.linkedin.com/in/mendu-nithish-reddy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+    <a href="mailto:nithishreddy2809@gmail.com"><img alt="Email Nithish" src="https://img.shields.io/badge/Email-26364B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+    <a href="https://github.com/Nithish-2809?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Repositories-182230?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  </p>
+</div>I build tools that make information easier to find. With ElectricSearch, I wanted to find a screenshot by a phrase I remembered, even if I’d forgotten the filename. Now I’m working on a similar problem for developers — figuring out where to start in an unfamiliar codebase.
+🔭 Currently building
+RepoPilot AI · GitHub repository explorer
+I’m building a Chrome extension that gives developers a guided introduction to a public repository. The engineering challenge is deciding which files a model needs to read.
+
+The Python backend ranks files, skips generated and binary content, and splits the selected code into batches. It runs up to three analyses in parallel, then combines the results into a repository overview.
+
+Python LangChain Gemini asyncio GitHub API
+🛠 Selected projects
+ElectricSearch · Offline screenshot search
+Search screenshots by exact words or by meaning. Tesseract extracts text, SQLite FTS5 indexes it, and a local embedding model handles semantic search. Images stay on the device.
+448 screenshots · About 4 minutes → 2 minutes
+I moved OCR from a single thread to a worker pool. In my local benchmark, processing time fell from 240–260 seconds to 110–130 seconds.
+
+Electron React Node.js SQLite FTS5 Tesseract OCR
+Source code · Releases
+TeamFlow · Real-time collaboration
+Teams can organize work on drag-and-drop boards, invite members and chat in real time. I used Socket.IO to keep connected clients in sync and MongoDB transactions to keep related records consistent when deleting a board.
+
+React Zustand Express Socket.IO MongoDB
+Frontend · Backend
+LocalLynk · Neighborhood marketplace
+Buyers can find nearby listings, message sellers and track orders. I used MongoDB’s 2dsphere index for distance-based discovery and Stripe test mode for checkout.
+
+React Node.js MongoDB Socket.IO Stripe
+Frontend · Backend
+⚙️ Tools I use
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,java,react,nodejs,express,electron&amp;theme=dark" alt="Python, C++, JavaScript, Java, React, Node.js, Express and Electron" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,sqlite,mysql,redis,git,postman,vercel,vscode&amp;theme=dark" alt="MongoDB, SQLite, MySQL, Redis, Git, Postman, Vercel and VS Code" />
+</p>Area	What I work with
+AI engineering	LangChain, LangGraph, retrieval-augmented generation (RAG), MCP, LangSmith
+Web and desktop	React, Electron, Node.js, Express, REST APIs, Socket.IO
+Data and search	MongoDB geospatial queries, SQLite FTS5, SQL, Redis, embeddings
+🏆 Hackathons and problem solving
+- Runner-up at KL University’s 24-hour hackathon, with 120+ teams competing.
+- Top 7 at JNTU Brainstorm.
+- 600+ problems solved across LeetCode and GeeksforGeeks. My solutions are on GitHub — LeetCode and GeeksforGeeks.
+
+
+<details>
+<summary><strong>Certifications</strong></summary>- Postman API Fundamentals
+- Data Science with NumPy and Pandas · CampusX
+</details>Working on developer tools, search or AI applications? I’d love to hear what your team is building.
+Email me · Connect on LinkedIn · Visit my portfolio
