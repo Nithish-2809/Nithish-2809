@@ -92,23 +92,6 @@ I'm looking for internships in **AI / Generative AI / Agentic AI, Software Engin
 </tr>
 </table>
 
-## Inside RepoPilot AI
-
-```mermaid
-flowchart LR
-    A([GitHub repo]) --> B[Filter and prioritize files]
-    B --> C[Chunk code and build context]
-    C --> D[Concurrent LLM batch analysis]
-    D --> E([Repository summary])
-    D -.planned.-> F[Dependency visualization]
-    D -.planned.-> G[Issue analysis]
-
-    classDef core fill:#6d28d9,stroke:#a78bfa,color:#ffffff
-    classDef next fill:transparent,stroke:#06b6d4,stroke-dasharray:5 5
-    class A,B,C,D,E core
-    class F,G next
-```
-
 ## Tech stack
 
 **Generative and agentic AI**
@@ -170,9 +153,8 @@ flowchart LR
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithish-2809/Nithish-2809/output/snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/Nithish-2809/Nithish-2809/output/snake.svg" alt="Snake animation over the contribution grid" />
 </picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f172a,50:6d28d9,100:06b6d4" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f172a,50:6d28d9,100:06b6d4" alt="" /
 
 </div>
