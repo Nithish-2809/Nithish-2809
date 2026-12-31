@@ -155,6 +155,5 @@ I'm looking for internships in **AI / Generative AI / Agentic AI, Software Engin
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithish-2809/Nithish-2809/output/snake-dark.svg" />
 </picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f172a,50:6d28d9,100:06b6d4" alt="" /
 
 </div>
