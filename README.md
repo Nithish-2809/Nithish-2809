@@ -1,55 +1,178 @@
 <div align="center">
-  <img width="100%" alt="Nithish Reddy Mendu • AI Engineering and Software Development" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0B1220,60:12365B,100:0F766E&amp;height=172&amp;text=Nithish%20Reddy%20Mendu&amp;fontSize=48&amp;fontColor=F0FDFA&amp;fontAlignY=42&amp;desc=AI%20ENGINEERING%20%20%2F%20%20SOFTWARE%20DEVELOPMENT&amp;descAlignY=69&amp;descSize=18&amp;descColor=99F6E4" />
-  <p><strong>B.Tech in Computer Science · MGIT Hyderabad · Class of 2028</strong><br/>
-  Open to AI engineering and software development internships</p>
-  <p>
-    <a href="https://electrowiz.site"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
-    <a href="https://www.linkedin.com/in/mendu-nithish-reddy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
-    <a href="mailto:nithishreddy2809@gmail.com"><img alt="Email Nithish" src="https://img.shields.io/badge/Email-26364B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-    <a href="https://github.com/Nithish-2809?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Repositories-182230?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-  </p>
-</div>I build tools that make information easier to find. With ElectricSearch, I wanted to find a screenshot by a phrase I remembered, even if I’d forgotten the filename. Now I’m working on a similar problem for developers — figuring out where to start in an unfamiliar codebase.
-🔭 Currently building
-RepoPilot AI · GitHub repository explorer
-I’m building a Chrome extension that gives developers a guided introduction to a public repository. The engineering challenge is deciding which files a model needs to read.
 
-The Python backend ranks files, skips generated and binary content, and splits the selected code into batches. It runs up to three analyses in parallel, then combines the results into a repository overview.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,50:6d28d9,100:06b6d4&text=Mendu%20Nithish%20Reddy&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineering%20and%20Software%20Engineering&descSize=19&descAlignY=57&animation=fadeIn" alt="Mendu Nithish Reddy, AI Engineering and Software Engineering" />
 
-Python LangChain Gemini asyncio GitHub API
-🛠 Selected projects
-ElectricSearch · Offline screenshot search
-Search screenshots by exact words or by meaning. Tesseract extracts text, SQLite FTS5 indexes it, and a local embedding model handles semantic search. Images stay on the device.
-448 screenshots · About 4 minutes → 2 minutes
-I moved OCR from a single thread to a worker pool. In my local benchmark, processing time fell from 240–260 seconds to 110–130 seconds.
+<a href="https://electrowiz.site"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&lines=LLM+apps+with+LangChain+and+Gemini;Real-time+full-stack+platforms;Offline-first+desktop+search;Open+to+AI+and+Software+Engineering+internships" alt="LLM apps, real-time platforms, offline-first search. Open to internships." /></a>
 
-Electron React Node.js SQLite FTS5 Tesseract OCR
-Source code · Releases
-TeamFlow · Real-time collaboration
-Teams can organize work on drag-and-drop boards, invite members and chat in real time. I used Socket.IO to keep connected clients in sync and MongoDB transactions to keep related records consistent when deleting a board.
+[![Portfolio](https://img.shields.io/badge/Portfolio-electrowiz.site-6D28D9?style=for-the-badge)](https://electrowiz.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mendu-nithish-reddy/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Nithish__2809-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Nithish_2809/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/nithishreozxj/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nithishreddy2809@gmail.com)
 
-React Zustand Express Socket.IO MongoDB
-Frontend · Backend
-LocalLynk · Neighborhood marketplace
-Buyers can find nearby listings, message sellers and track orders. I used MongoDB’s 2dsphere index for distance-based discovery and Stripe test mode for checkout.
+</div>
 
-React Node.js MongoDB Socket.IO Stripe
-Frontend · Backend
-⚙️ Tools I use
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,java,react,nodejs,express,electron&amp;theme=dark" alt="Python, C++, JavaScript, Java, React, Node.js, Express and Electron" /><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,sqlite,mysql,redis,git,postman,vercel,vscode&amp;theme=dark" alt="MongoDB, SQLite, MySQL, Redis, Git, Postman, Vercel and VS Code" />
-</p>Area	What I work with
-AI engineering	LangChain, LangGraph, retrieval-augmented generation (RAG), MCP, LangSmith
-Web and desktop	React, Electron, Node.js, Express, REST APIs, Socket.IO
-Data and search	MongoDB geospatial queries, SQLite FTS5, SQL, Redis, embeddings
-🏆 Hackathons and problem solving
-- Runner-up at KL University’s 24-hour hackathon, with 120+ teams competing.
-- Top 7 at JNTU Brainstorm.
-- 600+ problems solved across LeetCode and GeeksforGeeks. My solutions are on GitHub — LeetCode and GeeksforGeeks.
+## Hi, I'm Nithish
 
+I'm a Computer Science undergraduate at **MGIT, Hyderabad** (class of 2028). I work where AI engineering meets solid software: retrieval, agents and LLM workflows, backed by APIs, databases and interfaces that hold up.
+
+I'm looking for internships in **AI / Generative AI / Agentic AI, Software Engineering and Full-Stack Development**.
+
+<table>
+<tr>
+<td align="center" width="25%"><h2>600+</h2>DSA problems on LeetCode and GeeksforGeeks</td>
+<td align="center" width="25%"><h2>Runner-up</h2>KL University 24-hour Hackathon, 120+ teams</td>
+<td align="center" width="25%"><h2>Top 7</h2>JNTU Brainstorm Hackathon</td>
+<td align="center" width="25%"><h2>9.05</h2>CGPA out of 10, after 4th semester</td>
+</tr>
+</table>
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔎 ElectricSearch
+**Offline-first screenshot search engine**
+
+- Full-text and semantic search over your screenshots
+- Worker pools cut OCR processing time by about **56%**
+- Processing stays on your machine
+
+`Electron` `React` `Node.js` `SQLite FTS5` `OCR` `Local embeddings`
+
+[**View repository**](https://github.com/Nithish-2809/ElectricSearch)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 TeamFlow
+**Real-time project collaboration**
+
+- Drag-and-drop tasks, invitations and live messaging
+- Role-based authorization and database transactions
+- **40+ REST APIs**
+
+`MERN` `Socket.IO` `Zustand` `JWT` `Google OAuth`
+
+[**Backend**](https://github.com/Nithish-2809/TeamFlow-backend) | [**Frontend**](https://github.com/Nithish-2809/TeamFlow-frontend)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📍 LocalLynk
+**Hyperlocal buy-and-sell marketplace**
+
+- Location-based discovery with geospatial indexing
+- Real-time buyer and seller chat
+- Order management with Stripe in test mode
+
+`MERN` `Socket.IO` `MongoDB Geospatial` `Stripe`
+
+[**Backend**](https://github.com/Nithish-2809/LocalLynk) | [**Frontend**](https://github.com/Nithish-2809/locallynk-frontend)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 RepoPilot AI `in progress`
+**Chrome extension that analyzes GitHub repos**
+
+- Filters and prioritizes files, then chunks the code
+- Runs concurrent LLM batch analysis and summarizes the repo
+- Planned: dependency visualization and issue analysis
+
+`Python` `LangChain` `Gemini` `GitHub API`
+
+[**View repository**](https://github.com/Nithish-2809/RepoPilot-AI)
+
+</td>
+</tr>
+</table>
+
+## Inside RepoPilot AI
+
+```mermaid
+flowchart LR
+    A([GitHub repo]) --> B[Filter and prioritize files]
+    B --> C[Chunk code and build context]
+    C --> D[Concurrent LLM batch analysis]
+    D --> E([Repository summary])
+    D -.planned.-> F[Dependency visualization]
+    D -.planned.-> G[Issue analysis]
+
+    classDef core fill:#6d28d9,stroke:#a78bfa,color:#ffffff
+    classDef next fill:transparent,stroke:#06b6d4,stroke-dasharray:5 5
+    class A,B,C,D,E core
+    class F,G next
+```
+
+## Tech stack
+
+**Generative and agentic AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+
+**Languages and frontend**
+
+<img src="https://skillicons.dev/icons?i=cpp,py,js,java,react,vite,html,css,bootstrap" alt="C++, Python, JavaScript, Java, React, Vite, HTML, CSS, Bootstrap" />
+
+**Backend, data and desktop**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite,redis,electron" alt="Node.js, Express, MongoDB, MySQL, SQLite, Redis, Electron" />
+
+**Tools and deployment**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,jenkins" alt="Git, GitHub, VS Code, Postman, Vercel, Jenkins" />
 
 <details>
-<summary><strong>Certifications</strong></summary>- Postman API Fundamentals
-- Data Science with NumPy and Pandas · CampusX
-</details>Working on developer tools, search or AI applications? I’d love to hear what your team is building.
-Email me · Connect on LinkedIn · Visit my portfolio
+<summary><b>Computer science and system design foundations</b></summary>
+<br>
+
+- **Core:** Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Software Engineering
+- **System design:** load balancing, caching, database scaling, message queues, CDNs, rate limiting, CAP theorem
+
+</details>
+
+## What I'm working on
+
+- **Shipping:** RepoPilot AI
+- **Learning:** LLM evaluations, AI system design and end-to-end AI applications
+- **Practicing:** advanced agentic patterns such as Corrective RAG, Self-RAG and human-in-the-loop workflows
+
+## Certifications
+
+- Postman API Fundamentals
+- NumPy and Pandas, CampusX
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Nithish-2809&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nithish-2809&theme=tokyonight" alt="GitHub profile summary" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nithish-2809&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph" />
+
+<img src="https://leetcard.jacoblin.cool/Nithish_2809?theme=dark&ext=heatmap" alt="LeetCode statistics" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithish-2809/Nithish-2809/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Nithish-2809/Nithish-2809/output/snake.svg" alt="Snake animation over the contribution grid" />
+</picture>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f172a,50:6d28d9,100:06b6d4" alt="" />
+
+</div>
